@@ -1,0 +1,23 @@
+# === Python Backend ===
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+env/
+venv/
+.venv/
+.env
+.env.*
+
+# === Node Frontend ===
+node_modules/
+dist/
+build/
+*.log
+npm-debug.log*
+
+# === OS / Editor Files ===
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
