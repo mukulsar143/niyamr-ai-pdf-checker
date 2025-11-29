@@ -1,6 +1,6 @@
-# NIYAMR AI - PDF Checker (Full Stack)
+# PDF Checker (Full Stack)
 
-# NIYAMR AI – PDF Compliance Checker (Full-Stack)
+# PDF Compliance Checker (Full-Stack)
 
 A simple full-stack application that:
 - Uploads a PDF
